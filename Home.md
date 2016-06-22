@@ -17,7 +17,7 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
 	}
 
 
-##** Override：**
+## Override：
 	@Override
     public void onLoadMore() {
         presenter.onLoadMore();//上拉加载更多的逻辑
