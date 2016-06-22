@@ -17,7 +17,7 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
 	}
 
 
-## Override：
+##**Override：**
 	@Override
     public void onLoadMore() {
         presenter.onLoadMore();//上拉加载更多的逻辑
@@ -57,10 +57,12 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
 		ClassicRecyclerViewLayout mLayout;
 		
 		RecyclerView mRecyclerView;
-		
-		mRecyclerView = mLayout.initRecyclerView();
-		
-	其他使用方式和RecyclerView一样
+
+	
+##初始化
+	mLayout.setPullListener(this);
+	mLayout.setRefreshFailed(this);
+	mRecyclerView = mPvlLayout.initRecyclerView();//其他使用方式和RecyclerView一样
 	
 	
 ##**xml**
@@ -93,4 +95,3 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
     	public static final String onFailedComplete = "ON_FAILED_COMPLETE";
 	}
 	
-
