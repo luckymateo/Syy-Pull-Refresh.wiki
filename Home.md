@@ -62,7 +62,7 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
 ##初始化
 	mLayout.setPullListener(this);
 	mLayout.setRefreshFailed(this);
-	mRecyclerView = mPvlLayout.initRecyclerView();//其他使用方式和RecyclerView一样
+	mRecyclerView = mLayout.initRecyclerView();//其他使用方式和RecyclerView一样
 	
 	
 ##**xml**
