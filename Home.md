@@ -30,7 +30,7 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
 
     @Override
     public void onCompleteRefresh(final String action) {
-        mPvlLayout.onCompleteRefresh(action);//请求完成后的动作
+        mLayout.onCompleteRefresh(action);//请求完成后的动作
     }
 
     @Override
