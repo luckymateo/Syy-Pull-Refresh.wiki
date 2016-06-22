@@ -1,8 +1,7 @@
 ##下拉刷新、上拉加载
 PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshListener<T, R>）
 		
-	<T>pull up To Refresh Data
-	<R>pull down To Load More Data
+	<T>pull up To Refresh Data , <R>pull down To Load More Data
 
 	public interface PullRefreshListener<T, R> 
 		extends OnRefreshListener, OnLoadMoreListener {
