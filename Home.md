@@ -71,7 +71,7 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
         	android:layout_width="match_parent"
         	android:layout_height="match_parent"/>
 
-                替换为-->
+       替换为-->
 		<view.library.refresh.ClassicAllRecyclerView
         	android:id="@+id/pvl_layout"
         	android:layout_width="match_parent"
