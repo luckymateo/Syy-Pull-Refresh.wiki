@@ -44,3 +44,8 @@ SwipeToLoadLayout 中分别会去加载 **headerView footerView  SwipeView**
 		~
 		~
 	</FramLayout>
+
+##附录
+
+   自定义实现得自己去写加载动画等相关代码，目前项目中用到的不是太多，所以不在此详解，有需要的地方可参考本文Demo。。（ClassicAllRecyclerView 中已经将加载动画封装，可供参考）
+
