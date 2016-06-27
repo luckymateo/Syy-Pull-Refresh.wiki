@@ -70,15 +70,15 @@ PullRefreshListener<T, R>（所有需要的场景，View去集成PullRefreshList
         	android:id="@+id/rv_layout"
         	android:layout_width="match_parent"
         	android:layout_height="match_parent"/>
-                (ClassicNoPullDownRecyclerView 无下拉刷新、ClassicNoPullUpRecyclerView 无上拉加载)
-                根据需求选择......
 
                 替换为-->
 		<view.library.refresh.ClassicAllRecyclerView
         	android:id="@+id/pvl_layout"
         	android:layout_width="match_parent"
         	android:layout_height="match_parent" />
- 
+
+          (ClassicNoPullDownRecyclerView 无下拉刷新、ClassicNoPullUpRecyclerView 无上拉加载)
+          根据需求选择...
  
 ##xml属性
 	app:autoRefresh="true" 进入是否自动刷新
